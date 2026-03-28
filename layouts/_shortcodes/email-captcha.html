@@ -1,0 +1,23 @@
+<div id="email-captcha-container" style="margin: 1rem 0;">
+  <p style="margin-bottom: 0.75rem;">Complete the check below to reveal the email address:</p>
+  <div class="cf-turnstile"
+       data-sitekey="0x4AAAAAACxRRbcD31MceCtD"
+       data-callback="onTurnstileSuccess"
+       data-theme="dark">
+  </div>
+  <div id="email-reveal" style="display:none; margin-top: 1rem;">
+    <a id="email-link" href="#"></a>
+  </div>
+</div>
+
+<script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
+<script>
+function onTurnstileSuccess(token) {
+  var c = [109,97,101,108,121,115,46,106,117,115,115,101,97,117,120,64,105,107,46,109,101];
+  var email = c.map(function(n) { return String.fromCharCode(n); }).join('');
+  var link = document.getElementById('email-link');
+  link.href = 'mailto:' + email;
+  link.textContent = email;
+  document.getElementById('email-reveal').style.display = 'block';
+}
+</script>

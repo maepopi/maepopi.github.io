@@ -12,7 +12,7 @@ Feel free to reach out for collaborations, research discussions, or just to say 
 
 ### Email
 
-[maelys.jusseaux@ik.me](mailto:maelys.jusseaux@ik.me)
+{{< email-captcha >}}
 
 ---
 
