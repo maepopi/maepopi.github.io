@@ -8,7 +8,7 @@ featured_image: "/img/hero.jpg"
   <img src="/img/prof_pic.png" alt="Maëlys Jusseaux">
   <div>
 
-Research Engineer with **10 years experience** in **3D, XR technologies and Artificial Intelligence**. I design, develop and deploy **large-scale**, **production-ready pipelines** by combining innovative solutions across AI, computer vision, and 3D (automated model training systems, image to 3D pipelines). Highly **adaptable** and **fast-learning**, I bring a versatile profile with **strong technical depth**. I also have solid **interpersonal skills**, enabling effective **team coordination**, and successful **project leadership**.
+Research Engineer with **10 years experience** in **3D, XR technologies and Artificial Intelligence**, currently **AI Research Engineer at [Sandflow](https://sandflow.ai/)**, where I co-authored [**Dust**](https://arxiv.org/abs/2612.20963), a family of small open models that write 3D assets as code. I design, develop and deploy **large-scale**, **production-ready pipelines** by combining innovative solutions across AI, computer vision, and 3D (automated model training systems, image to 3D pipelines). Highly **adaptable** and **fast-learning**, I bring a versatile profile with **strong technical depth**. I also have solid **interpersonal skills**, enabling effective **team coordination**, and successful **project leadership**.
 
   </div>
 </div>
