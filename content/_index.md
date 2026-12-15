@@ -27,6 +27,15 @@ Research Engineer with **10 years experience** in **3D, XR technologies and Arti
 <img src="https://img.shields.io/badge/Gradio-F9D76C?style=flat-square&logoColor=black" alt="Gradio">
 <img src="https://img.shields.io/badge/Diffusers-FFD21E?style=flat-square&logo=huggingface&logoColor=black" alt="Diffusers">
 <img src="https://img.shields.io/badge/Transformers-FFD21E?style=flat-square&logo=huggingface&logoColor=black" alt="Transformers">
+<img src="https://img.shields.io/badge/vLLM-30A2FF?style=flat-square&logoColor=white" alt="vLLM">
+</p>
+</div>
+<div class="tech-subsection">
+<h3 class="tech-subsection-title">Training & Optimization</h3>
+<p class="tech-badges">
+<img src="https://img.shields.io/badge/Fine--tuning-E65100?style=flat-square&logoColor=white" alt="Fine-tuning">
+<img src="https://img.shields.io/badge/Reinforcement%20Learning-E65100?style=flat-square&logoColor=white" alt="Reinforcement Learning">
+<img src="https://img.shields.io/badge/Quantization%20(int8%2C%20GPTQ)-E65100?style=flat-square&logoColor=white" alt="Quantization (int8, GPTQ)">
 </p>
 </div>
 <div class="tech-subsection">
@@ -35,6 +44,8 @@ Research Engineer with **10 years experience** in **3D, XR technologies and Arti
 <img src="https://img.shields.io/badge/Stable%20Diffusion-8A2BE2?style=flat-square&logoColor=white" alt="Stable Diffusion">
 <img src="https://img.shields.io/badge/Flux-7B2FBE?style=flat-square&logoColor=white" alt="Flux">
 <img src="https://img.shields.io/badge/Wan%202.2-7B2FBE?style=flat-square&logoColor=white" alt="Wan 2.2">
+<img src="https://img.shields.io/badge/FLUX.2-7B2FBE?style=flat-square&logoColor=white" alt="FLUX.2">
+<img src="https://img.shields.io/badge/MiniMax%20H3-7B2FBE?style=flat-square&logoColor=white" alt="MiniMax H3">
 <img src="https://img.shields.io/badge/LoRAs-9C27B0?style=flat-square&logoColor=white" alt="LoRAs">
 <img src="https://img.shields.io/badge/BLoRAs-9C27B0?style=flat-square&logoColor=white" alt="BLoRAs">
 <img src="https://img.shields.io/badge/IPAdapters-9C27B0?style=flat-square&logoColor=white" alt="IPAdapters">
@@ -50,6 +61,8 @@ Research Engineer with **10 years experience** in **3D, XR technologies and Arti
 <img src="https://img.shields.io/badge/Florence-0078D4?style=flat-square&logo=microsoft&logoColor=white" alt="Florence">
 <img src="https://img.shields.io/badge/Moondream-4a4a4a?style=flat-square&logoColor=white" alt="Moondream">
 <img src="https://img.shields.io/badge/Deepseek-4a4a4a?style=flat-square&logoColor=white" alt="Deepseek">
+<img src="https://img.shields.io/badge/Qwen%203.5-4a4a4a?style=flat-square&logoColor=white" alt="Qwen 3.5">
+<img src="https://img.shields.io/badge/Gemma%204-4285F4?style=flat-square&logo=google&logoColor=white" alt="Gemma 4">
 </p>
 </div>
 <div class="tech-subsection">
@@ -59,6 +72,17 @@ Research Engineer with **10 years experience** in **3D, XR technologies and Arti
 <img src="https://img.shields.io/badge/Zonos-00897B?style=flat-square&logoColor=white" alt="Zonos">
 <img src="https://img.shields.io/badge/Index--TTS2-00897B?style=flat-square&logoColor=white" alt="Index-TTS2">
 <img src="https://img.shields.io/badge/Coqui%20XTTS2-00897B?style=flat-square&logoColor=white" alt="Coqui XTTS2">
+<img src="https://img.shields.io/badge/Chatterbox-00897B?style=flat-square&logoColor=white" alt="Chatterbox">
+<img src="https://img.shields.io/badge/CosyVoice3-00897B?style=flat-square&logoColor=white" alt="CosyVoice3">
+</p>
+</div>
+<div class="tech-subsection">
+<h3 class="tech-subsection-title">Voice Conversion & Speech</h3>
+<p class="tech-badges">
+<img src="https://img.shields.io/badge/Seed--VC-00695C?style=flat-square&logoColor=white" alt="Seed-VC">
+<img src="https://img.shields.io/badge/Chatterbox%20VC-00695C?style=flat-square&logoColor=white" alt="Chatterbox VC">
+<img src="https://img.shields.io/badge/RVC-00695C?style=flat-square&logoColor=white" alt="RVC">
+<img src="https://img.shields.io/badge/Whisper-412991?style=flat-square&logo=openai&logoColor=white" alt="Whisper">
 </p>
 </div>
 <div class="tech-subsection">
@@ -74,6 +98,8 @@ Research Engineer with **10 years experience** in **3D, XR technologies and Arti
 <img src="https://img.shields.io/badge/Omnipart-FF5722?style=flat-square&logoColor=white" alt="Omnipart">
 <img src="https://img.shields.io/badge/PartField-FF5722?style=flat-square&logoColor=white" alt="PartField">
 <img src="https://img.shields.io/badge/SAMPart3D-FF5722?style=flat-square&logoColor=white" alt="SAMPart3D">
+<img src="https://img.shields.io/badge/Dust-793CFF?style=flat-square&logoColor=white" alt="Dust">
+<img src="https://img.shields.io/badge/Sand3D-793CFF?style=flat-square&logoColor=white" alt="Sand3D">
 </p>
 </div>
 {{< /tech_stack_tab >}}

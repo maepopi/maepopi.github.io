@@ -86,15 +86,19 @@ Thesis: *The Numinous Heritage Experience* — eliciting transcendence through i
 {{< cv_tab name="Skills" index="2" >}}
 ### AI Development
 
-**Frameworks & Tooling** · PyTorch · TensorFlow · Keras · ComfyUI · Kohya-SS · Gradio · Diffusers · Transformers
+**Frameworks & Tooling** · PyTorch · TensorFlow · Keras · ComfyUI · Kohya-SS · Gradio · Diffusers · Transformers · vLLM
 
-**Image & Video Generation** · Stable Diffusion · Flux · Wan 2.2 · Bytedance Seedream API · LoRAs · BLoRAs · IPAdapters · Condeltas
+**Training & Optimization** · Fine-tuning · Reinforcement Learning · Quantization (int8, GPTQ)
 
-**Text Generation** · Open-webui · Gemini API · OpenAI API · Florence · Moondream · Deepseek
+**Image & Video Generation** · Stable Diffusion · Flux · Wan 2.2 · FLUX.2 · MiniMax H3 · Bytedance Seedream API · LoRAs · BLoRAs · IPAdapters · Condeltas
 
-**Voice Generation** · Tortoise-TTS · Zonos · Index-TTS2 · Coqui XTTS2
+**Text Generation** · Open-webui · Gemini API · OpenAI API · Florence · Moondream · Deepseek · Qwen 3.5 · Gemma 4
 
-**3D Generation & Segmentation** · Hunyuan · Trellis · Tripo · Partpacker · Craftsman3D · SAMesh · HunyuanPart3D · Omnipart · PartField · SAMPart3D
+**Voice Generation** · Tortoise-TTS · Zonos · Index-TTS2 · Coqui XTTS2 · Chatterbox · CosyVoice3
+
+**Voice Conversion & Speech** · Seed-VC · Chatterbox VC · RVC · Whisper
+
+**3D Generation & Segmentation** · Hunyuan · Trellis · Tripo · Partpacker · Craftsman3D · SAMesh · HunyuanPart3D · Omnipart · PartField · SAMPart3D · Dust · Sand3D
 
 ### Programming
 
