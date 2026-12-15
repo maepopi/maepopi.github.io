@@ -21,7 +21,7 @@ layout: cv
 - Take an active role in research and technology watch to anticipate changes in the field and expand the team's capabilities
 
 ### 3D & Computer Vision Research Engineer
-**Physicl** · Paris · `Jul 2022 – Aug 2026`
+**Physicl** · Paris · `Jul 2022 – Jun 2026`
 
 - AI engineering, development and project management (multimodal generative AI, fine-tuning, data management, AI pipelines)
 - Development and maintenance of AI pipeline tools (automated training, custom ComfyUI nodes, Gradio playgrounds)
