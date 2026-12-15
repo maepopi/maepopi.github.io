@@ -88,7 +88,7 @@ Thesis: *The Numinous Heritage Experience* — eliciting transcendence through i
 
 **Frameworks & Tooling** · PyTorch · TensorFlow · Keras · ComfyUI · Kohya-SS · Gradio · Diffusers · Transformers · vLLM
 
-**Training & Optimization** · Fine-tuning · Reinforcement Learning · Quantization (int8, GPTQ)
+**Training & Optimization** · Fine-tuning · Quantization (int8, GPTQ)
 
 **Image & Video Generation** · Stable Diffusion · Flux · Wan 2.2 · FLUX.2 · MiniMax H3 · Bytedance Seedream API · LoRAs · BLoRAs · IPAdapters · Condeltas
 

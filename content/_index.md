@@ -34,7 +34,6 @@ Research Engineer with **10 years experience** in **3D, XR technologies and Arti
 <h3 class="tech-subsection-title">Training & Optimization</h3>
 <p class="tech-badges">
 <img src="https://img.shields.io/badge/Fine--tuning-E65100?style=flat-square&logoColor=white" alt="Fine-tuning">
-<img src="https://img.shields.io/badge/Reinforcement%20Learning-E65100?style=flat-square&logoColor=white" alt="Reinforcement Learning">
 <img src="https://img.shields.io/badge/Quantization%20(int8%2C%20GPTQ)-E65100?style=flat-square&logoColor=white" alt="Quantization (int8, GPTQ)">
 </p>
 </div>
