@@ -8,8 +8,20 @@ layout: cv
 {{< cv_tabs names="Experience,Education,Skills" >}}
 
 {{< cv_tab name="Experience" index="0" >}}
+### AI Research Engineer
+**Sandflow** · Paris · `Sept 2026 – Present`
+
+- Design, develop, and optimize machine learning (ML) pipelines for 3D generation, ensuring model performance, reliability, and quality
+- Evaluate and integrate new algorithms or models to make existing solutions more efficient and relevant
+- Deploy machine learning models to production in a demanding, constantly evolving technical environment
+- Collaborate with development teams to build new ML-based features that follow clear technical specifications
+- Contribute to managing and evolving the codebase, with a focus on quality, consistency, and maintainability
+- Take part in code reviews, automated testing, and continuous improvement of development practices
+- Communicate regularly with stakeholders on technical progress, results, and upcoming changes to the ML architecture
+- Take an active role in research and technology watch to anticipate changes in the field and expand the team's capabilities
+
 ### 3D & Computer Vision Research Engineer
-**Nfinite SAS** · Paris · `Jul 2022 – Present`
+**Nfinite SAS** · Paris · `Jul 2022 – Aug 2026`
 
 - AI engineering, development and project management (multimodal generative AI, fine-tuning, data management, AI pipelines)
 - Development and maintenance of AI pipeline tools (automated training, custom ComfyUI nodes, Gradio playgrounds)

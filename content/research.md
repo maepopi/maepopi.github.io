@@ -30,6 +30,13 @@ Presentation on the digital reconstruction of colour in medieval art using the e
 {{< /research_tab >}}
 
 {{< research_tab index="1" >}}
+### Dust: Small Open Models That Write 3D Assets as Code
+**Thibault Neveu, Andrea Loy, Lucy Paureau, Maëlys Jusseaux, Glenn Avezoux, Fadwa Qorchi, July Rabot** · Sandflow · December 2026
+
+Introduces Sand3D, a compact Python language for 3D modeling, and a corpus of more than 110,000 industrial, hard-surface and organic assets written in it. Small open vision-language models (2B to 9B parameters) are fine-tuned on this corpus, then trained by reinforcement learning with a reward checking validity, connectivity and absolute scale on top of appearance and geometry. The resulting Dust models write each 3D program in a single attempt; the 9B model outperforms every open model evaluated in rigid F1, and on 3DCodeBench the models are statistically indistinguishable in shape from two of the frontier models evaluated.
+
+[View on arXiv](https://arxiv.org/abs/2612.20963) · [Models on Hugging Face](https://huggingface.co/collections/Sandflow/dust-6b1bbe646519381be3a9e4d9) · [Project page](https://sandflow.ai/dust/)
+
 ### Mona VR — recreating an experience. An artistic and expressive queuing simulator.
 **Piers Bishop, Chu-Yin CHEN (eds.)** · April 2020
 
