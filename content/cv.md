@@ -11,6 +11,7 @@ layout: cv
 ### AI Research Engineer
 **Sandflow** · Paris · `Sept 2026 – Present`
 
+- Co-author of [**Dust**](https://arxiv.org/abs/2612.20963), a family of small open vision-language models that write 3D assets as code (Sand3D)
 - Design, develop, and optimize machine learning (ML) pipelines for 3D generation, ensuring model performance, reliability, and quality
 - Evaluate and integrate new algorithms or models to make existing solutions more efficient and relevant
 - Deploy machine learning models to production in a demanding, constantly evolving technical environment
@@ -23,6 +24,7 @@ layout: cv
 ### 3D & Computer Vision Research Engineer
 **Physicl** · Paris · `Jul 2022 – Jun 2026`
 
+- Led applied research projects end to end, from technology watch to production: automated LoRA / B-LoRA training and evaluation pipelines, style transfer, and image-to-3D pipelines (generation, part segmentation, retopology)
 - AI engineering, development and project management (multimodal generative AI, fine-tuning, data management, AI pipelines)
 - Development and maintenance of AI pipeline tools (automated training, custom ComfyUI nodes, Gradio playgrounds)
 - Research, development, evaluation and deployment of AI models (technology watch, reports)
@@ -102,13 +104,13 @@ Thesis: *The Numinous Heritage Experience* — eliciting transcendence through i
 
 ### Programming
 
-**Languages (Mid)** · Python · LaTeX · Markdown
+**Primary Language** · Python (advanced)
 
-**Languages (Junior)** · C++ · MEL · Lua · Java · JavaScript
+**Working Knowledge** · C++ · MEL · Lua · Java · JavaScript
 
 **Platforms** · Linux · Windows · MacOS
 
-**Versioning & Development** · Git · Docker · Conda · UV
+**Development & Documentation** · Git · Docker · Conda · UV · LaTeX · Markdown
 
 ### Digital Creation
 

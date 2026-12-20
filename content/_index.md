@@ -8,7 +8,14 @@ featured_image: "/img/hero.jpg"
   <img src="/img/prof_pic.png" alt="Maëlys Jusseaux">
   <div>
 
-Research Engineer with **10 years experience** in **3D, XR technologies and Artificial Intelligence**, currently **AI Research Engineer at [Sandflow](https://sandflow.ai/)**, where I co-authored [**Dust**](https://arxiv.org/abs/2612.20963), a family of small open models that write 3D assets as code. I design, develop and deploy **large-scale**, **production-ready pipelines** by combining innovative solutions across AI, computer vision, and 3D (automated model training systems, image to 3D pipelines). Highly **adaptable** and **fast-learning**, I bring a versatile profile with **strong technical depth**. I also have solid **interpersonal skills**, enabling effective **team coordination**, and successful **project leadership**.
+**AI Research Engineer at [Sandflow](https://sandflow.ai/)** with **10 years in 3D, XR and AI** (since 2016). I turn research models into **production-ready 3D tools**: automated training and evaluation systems, **image-to-3D pipelines** (generation, part segmentation, retopology) and custom ComfyUI tooling. I co-authored [**Dust**](https://arxiv.org/abs/2612.20963), a family of small open models that write 3D assets as code. I lead applied research projects end to end, coordinate with product and engineering teams, and teach what I build through workshops and masterclasses.
+
+<ul class="career-glance">
+<li><span class="career-years">2026 –</span> <strong>Sandflow</strong> · AI Research Engineer · fine-tuning vision-language models for 3D generation</li>
+<li><span class="career-years">2022 – 2026</span> <strong>Physicl</strong> · 3D &amp; Computer Vision Research Engineer · led generative AI and image-to-3D R&amp;D projects</li>
+<li><span class="career-years">2017 – 2022</span> <strong>Opuscope</strong> · Researcher &amp; TD Pipeline · XR R&amp;D, PhD (CIFRE, Paris 8)</li>
+<li><span class="career-years">2016 – 2017</span> <strong>Iconem · Association André Breton</strong> · 3D scanning &amp; heritage digitisation</li>
+</ul>
 
   </div>
 </div>
@@ -105,15 +112,13 @@ Research Engineer with **10 years experience** in **3D, XR technologies and Arti
 
 {{< tech_stack_tab name="Programming" index="1" >}}
 <div class="tech-subsection">
-<h3 class="tech-subsection-title">Languages (Mid)</h3>
+<h3 class="tech-subsection-title">Primary Language</h3>
 <p class="tech-badges">
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
-<img src="https://img.shields.io/badge/LaTeX-008080?style=flat-square&logo=latex&logoColor=white" alt="LaTeX">
-<img src="https://img.shields.io/badge/Markdown-000000?style=flat-square&logo=markdown&logoColor=white" alt="Markdown">
+<img src="https://img.shields.io/badge/Python%20(advanced)-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python (advanced)">
 </p>
 </div>
 <div class="tech-subsection">
-<h3 class="tech-subsection-title">Languages (Junior)</h3>
+<h3 class="tech-subsection-title">Working Knowledge</h3>
 <p class="tech-badges">
 <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++">
 <img src="https://img.shields.io/badge/MEL-4a4a4a?style=flat-square&logoColor=white" alt="MEL">
@@ -131,12 +136,14 @@ Research Engineer with **10 years experience** in **3D, XR technologies and Arti
 </p>
 </div>
 <div class="tech-subsection">
-<h3 class="tech-subsection-title">Versioning & Development</h3>
+<h3 class="tech-subsection-title">Development & Documentation</h3>
 <p class="tech-badges">
 <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git">
 <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker">
 <img src="https://img.shields.io/badge/Conda-44A833?style=flat-square&logo=anaconda&logoColor=white" alt="Conda">
 <img src="https://img.shields.io/badge/UV-4a4a4a?style=flat-square&logoColor=white" alt="UV">
+<img src="https://img.shields.io/badge/LaTeX-008080?style=flat-square&logo=latex&logoColor=white" alt="LaTeX">
+<img src="https://img.shields.io/badge/Markdown-000000?style=flat-square&logo=markdown&logoColor=white" alt="Markdown">
 </p>
 </div>
 {{< /tech_stack_tab >}}

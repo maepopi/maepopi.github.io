@@ -560,3 +560,23 @@ header nav a.f3 { display: none !important; }
   article.page-contact,
   article[class^="page-"] { padding-left: 1rem !important; padding-right: 1rem !important; }
 }
+
+/* ── Career at a glance (home) ─────────────────── */
+.career-glance {
+  list-style: none;
+  margin: 0.75rem 0 0 0;
+  padding: 0;
+  font-size: 0.95rem;
+  line-height: 1.5;
+  text-align: left;
+}
+.career-glance li { margin: 0.2rem 0; padding-left: 0; }
+.career-years {
+  display: inline-block;
+  min-width: 6.5rem;
+  font-variant-numeric: tabular-nums;
+  opacity: 0.7;
+}
+@media (max-width: 600px) {
+  .career-years { display: block; min-width: 0; }
+}
